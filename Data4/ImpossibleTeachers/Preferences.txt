@@ -1,0 +1,7 @@
+T1 {"likes": [11, 14], "dislikes": [8, 10]}
+T2 {"likes": [13, 16], "dislikes": [11, 12]}
+T3 {"likes": [13, 15], "dislikes": [12, 13]}
+T4 {"likes": [10, 13], "dislikes": [17, 19]}
+T5 {"likes": [15, 17], "dislikes": [17, 19]}
+T6 {"likes": [14, 16], "dislikes": [17, 19]}
+T7 {"likes": [12, 15], "dislikes": [7, 9]}
